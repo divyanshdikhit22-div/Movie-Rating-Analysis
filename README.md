@@ -1,15 +1,15 @@
 # Movie-Rating-Analysis
-##Intern ID :- CTTS165
+# Intern ID :- CTTS165
 This project analyzes movie ratings using Python.
 
-#Tools Used:
+# Tools Used:
 - Python
 - Pandas
 - Matplotlib
 - Seaborn
 - Google Colab
 
-#Analysis Performed:
+# Analysis Performed:
 - Data Cleaning
 - Rating Analysis
 - Genre Analysis
